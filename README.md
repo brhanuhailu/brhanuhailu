@@ -14,7 +14,7 @@
 
 - 🌱 I’m currently seeking for **Full stack web development**
 
-- 👨‍💻 My portfolio is available at [https://brhanuhailu.github.io/myportfolio/](https://brhanuhailu) 
+- 👨‍💻 My portfolio is available at [https://brhanuhailu.github.io/myportfolio/](https://brhanuhailu.github.io/myportfolio/) 
 
 - 📝 I regularly write articles on [https://www.mecs-press.org/search.html?search=Brhanu](https://www.mecs-press.org/search.html?search=Brhanu)
 
