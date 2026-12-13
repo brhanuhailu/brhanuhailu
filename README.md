@@ -1,7 +1,7 @@
 <img align ="center" alt ="coding" width ="900" src="https://miro.medium.com/max/1400/1*izKn09qswR9lwJiHMqryeg.png">
 <h1 align="center">Hi 👋, I'm Brhanu</h1>
 <h3 align="center">
-  A Full Stack Trainee passionate about sustainable development & solving real world problems.
+  A Full Stack Developer passionate about sustainable development & solving real world problems.
 </h3>
 <h3 align="center">
   Computer Programmer | Entrepreneur | Available For Hire
@@ -12,7 +12,7 @@
 
 - 🔭 I’m interested in Web development
 
-- 🌱 I’m currently learning **Full stack web development**
+- 🌱 I’m currently seeking for **Full stack web development**
 
 - 👨‍💻 My portfolio is available at [https://brhanuhailu.github.io/](https://brhanuhailu.github.io/) .. it will be completed soon
 
